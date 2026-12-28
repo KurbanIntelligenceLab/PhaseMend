@@ -1,0 +1,257 @@
+{
+  "schema": "table_s7_gpu_benchmark_manifest_v1",
+  "timestamp_austin": "2026-12-28T00:33:25-06:00",
+  "git": {
+    "commit": "f06820e602d264ce8931e4fd9aee4818e6ac8335",
+    "branch": "jp/relative-energy-repair",
+    "dirty": true
+  },
+  "config_sha256": "8b59f94173ee5a533eb4ee5aee7eec042cec650e1e7d927df279dfa0b07d2f9f",
+  "config": {
+    "backbones": [
+      "cgcnn",
+      "painn"
+    ],
+    "panels": [
+      "qm7x",
+      "ani1ccx",
+      "geom_bace"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "methods": [
+      "phasemend",
+      "clean_A",
+      "centered_energy",
+      "pairwise",
+      "finetune_huber",
+      "ssd_huber",
+      "scrub_huber"
+    ],
+    "repetitions": 3,
+    "history": "A",
+    "withdrawal_request": "full_original"
+  },
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "gpu_uuid_sha256": "d6f4b46b413137717307194afc1972da99b52c1f5df57ea25839813381384349",
+    "total_mib": 32162.625,
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "torch": "2.11.0+cu128",
+    "python": "3.12.3",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "cpu_model": "Intel(R) Core(TM) Ultra 9 285K",
+    "deterministic": true,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "cudnn_benchmark": false,
+    "torch_num_threads": 1,
+    "cublas": ":4096:8",
+    "env_threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "nvidia_driver": "620.70.10",
+    "os_kernel": "6.14.0-37-generic"
+  },
+  "source_sha256": {
+    "benchmark_table_s7_gpu.py": "0ebde819fd4c3a23df009cfa14c613b9f6a0d3502ec1b930b720aeea7749acc4",
+    "phasemend.py": "b30d41c899947388f3c4ebf44d8e1dd15dd2655d8541eb7ae84efc0fee6680b2",
+    "reference_unlearning.py": "6d3e0c34f97cba8d14b3867b0b39ecac634374ffa4b8c756a2afe2a09845bfb4",
+    "backends.py": "fda22497b8c4a2d20dcae9e1048740074e9811e0878727e45a96918ea8145f28",
+    "molecular_backend.py": "b3a446fed8172a117a7ea249fe11a3126eacb52e3862180e1221336cac694637",
+    "sota_baselines.py": "3ce7e894a52c95092148d12c0693faac48af21746c5328ab00cab65b29fd98e4",
+    "centered_training.py": "6f8f0d560e0f23a4f53c4e04673f5fd01ea3fce8eca51b047a383daa81ba35f8",
+    "final_competitors.py": "a467dce0f8fdf97d97cbe3cc5be7cd40c27b9326d366f140695616825b293607",
+    "continue_painn.py": "fce43b751326cd123b417299c9d5578e75e377fc47215e2ce5592ddd7b91e2a9",
+    "transfer_features.py": "dfe032f0ee8d3f00265b01050df97d4b4b1305ee6489a163e6bc78b3dbb1cd28",
+    "replay_unranked_stages.py": "5130995e3113da88210ef0495c09c15a4ad2dba53c65f010883dd305cd926211"
+  },
+  "ledger_sha256": {
+    "outer_inputs": "e430e63b9d06e5dfb0206c044d70161d4896a71b93c83627b3a683b5f1e962ce",
+    "phasemend_results": "1dafb74a1d0c85986a17b8939b486a593cf33ea232cefb5d9950be0d11a8d60d",
+    "centered_training_results": "f453274983b3373eeabb7283d75df655eadffdb1686b93effdc622f3dccc2453"
+  },
+  "splits": {
+    "qm7x": {
+      "dev_input_sha256": "b0118a88b435387cc0218e2111f38ca9b584bc83a3dfe3d91673fed175ac6be0",
+      "outer_input_sha256": "93251ab33cfca23d7180aa3b4ed4d5dd74ac87d83569d1fe28573a1d2d98fff8",
+      "outer_graph_sha256": "61660e984c8d5f79bacec88d9f7690bc77b6d2c98dcf5e01a75f57620b93dfb8",
+      "e0_manifest_sha256": "ef355d10f90a1b6be7f47afe39aeb547bdb76cb2875f0cd25045d1f5f29d2b63",
+      "counts": {
+        "retain": 22219,
+        "forget": 3047,
+        "dev_val_aff": 821,
+        "dev_val_ret": 5696,
+        "outer_total": 3328,
+        "outer_val_aff": 278,
+        "outer_val_ret": 3050,
+        "outer_families_total": 719
+      }
+    },
+    "ani1ccx": {
+      "dev_input_sha256": "0ca58c8290e7aa3a5adb5ecce0479ee77ed4ebc26707d108ab57663c73af0c66",
+      "outer_input_sha256": "2de02640a1e75345d72803e915842745b998eb6f8fba5dc53605294d41b11232",
+      "outer_graph_sha256": "975602367667671d7a880643ca4eb3e3dfd439dabc7c2002b8e598a60173d3c1",
+      "e0_manifest_sha256": "773eeab1b05676a82deab31e95da754e7eb4c49039c3f49ed54948e9dc7bb90e",
+      "counts": {
+        "retain": 3037,
+        "forget": 3210,
+        "dev_val_aff": 644,
+        "dev_val_ret": 788,
+        "outer_total": 2700,
+        "outer_val_aff": 1369,
+        "outer_val_ret": 1331,
+        "outer_families_total": 345
+      }
+    },
+    "geom_bace": {
+      "dev_input_sha256": "f650429e3500700aced9fb8a156539d70bb5343b2aa4def5a9d12f57b8faaf8e",
+      "outer_input_sha256": "d160640cb66df59ed1c5bdf4487bd16cf85a8700783b1e32a08711f03869cccf",
+      "outer_graph_sha256": "12054333ca099dad8ecdf42977f9cdae0b509a17487df79075663e67795f36f6",
+      "e0_manifest_sha256": "773eeab1b05676a82deab31e95da754e7eb4c49039c3f49ed54948e9dc7bb90e",
+      "counts": {
+        "retain": 6152,
+        "forget": 1910,
+        "dev_val_aff": 460,
+        "dev_val_ret": 1540,
+        "outer_total": 4240,
+        "outer_val_aff": 1170,
+        "outer_val_ret": 3070,
+        "outer_families_total": 425
+      }
+    }
+  },
+  "checkpoints": {
+    "cgcnn": {
+      "qm7x": {
+        "0": {
+          "original_A_path": "runs/transfer/qm7x/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "52991f98ca5a98eb8b83a8f23fbed6584f175e853c37839cf71bf92789215e75",
+          "original_A_state_sha256": "c21c2f64c4a2fbeddd27f53aa601f1c6166cc2cda959c8d56080b20c5cd60d1d",
+          "training_json_sha256": "29a42a7f00db468a143d1d881b6fdd3a629eb888c640790bb34cfb7fba22467b"
+        },
+        "1": {
+          "original_A_path": "runs/final/qm7x/seed-1/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "c31efdb4a571ce97f6dc5277804f481d2eae80ee1b98dd15e211d6b480deb423",
+          "original_A_state_sha256": "7b2a0502986cd2d0f41f0c860fe634a809154caf8091f62808724a8d962b0f0e",
+          "training_json_sha256": "37373a0aea6dd9eeb6c9b4efb93d6a14718d4d8f41b48459c8b9f14543ac469e"
+        },
+        "2": {
+          "original_A_path": "runs/final/qm7x/seed-2/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "79e762abfbddb443ddddeb70795276e13ad1e9bf017f6cfaac1c8734e679df60",
+          "original_A_state_sha256": "edce1dc8aeaa1c494a23080f1c4b87853505020e11c49b23d6b21ee0fe389961",
+          "training_json_sha256": "4334a84d3e05ebd3cf2e0f85716adc375f912ff21f09f5d90b0a3393c7034bd0"
+        }
+      },
+      "ani1ccx": {
+        "0": {
+          "original_A_path": "runs/transfer/ani1ccx/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "dee4c097666b82d112812ab3b3027c6114f07d0e490f1ca81844327c97a451e0",
+          "original_A_state_sha256": "d4f6b78cdc82a2efe0be2dacadfbeea2106d55f9e8ec81fb383b94f9c59b5ce0",
+          "training_json_sha256": "6ebfffc0bda85b6d64f0af73d4c4790c182880b15b04e6d0ce1de98359209741"
+        },
+        "1": {
+          "original_A_path": "runs/final/ani1ccx/seed-1/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "f20f4c96bce0363f3a8ac84a840cf4751162e21f028579592f3c3f103a0c2aba",
+          "original_A_state_sha256": "cf8b4c7432d866f2cafa278502815027140bf3f08f98a2bda9e8a7bc0b7d0bb8",
+          "training_json_sha256": "3eef1b5e74d91d2878f74440fd5ba3c65118782cb72521d07157351611d93a8b"
+        },
+        "2": {
+          "original_A_path": "runs/final/ani1ccx/seed-2/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "39c424e01c122a0b3fa4cdbf61982ef5604d431a329c6ba3de9dbba781be37da",
+          "original_A_state_sha256": "ea1ddaf4a9c2d720a4ec55f8401e284da31136ba1378b7d60d9101db4f150c03",
+          "training_json_sha256": "e37ffee5760e990ab375cbb93d49f78b6bb116134b9376edf33a8514513d9bfe"
+        }
+      },
+      "geom_bace": {
+        "0": {
+          "original_A_path": "runs/transfer/geom_bace/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "b3bfd8960816cc15ba6eb56fa25bd6e90fccc6502ce5250a3fe83a6d73bb924b",
+          "original_A_state_sha256": "c781d6134803330771a36fd800f89cc4532369314b91c15eca07a773d6ca8a63",
+          "training_json_sha256": "52844a93c105383926f64fb946f86c324697ea3ddad86c4614c66784b90b240e"
+        },
+        "1": {
+          "original_A_path": "runs/final/geom_bace/seed-1/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "8f4c91f461d4456aad95ba77a1ba8d9296fd0f2ad932c1b2c8010dee0c8e6695",
+          "original_A_state_sha256": "7877c9d0366963f01b23727fc6fb9fc46fc73fea1d896060d5cbef12b4f01e4f",
+          "training_json_sha256": "863796e6025352f2b28d3d94dbf74f2c22678afb8cee9cddf57b18bfdfd7dfac"
+        },
+        "2": {
+          "original_A_path": "runs/final/geom_bace/seed-2/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "5c80bc1e1f41a42be33f0f5be0d2e86693ab29c9223a81a352ce9b09ed7a34b2",
+          "original_A_state_sha256": "4fa29c6369792d1e4a09b2e3221f8350569597347644ee51ea8457d81460fe47",
+          "training_json_sha256": "efb1965b945ec3d31c0af41a04d513ced3f3a0bbd275d9685193fd72783b25f5"
+        }
+      }
+    },
+    "painn": {
+      "qm7x": {
+        "0": {
+          "original_A_path": "painn_runs/painn_final/qm7x/seed-0/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "bc2fcc8264526b5a49e5f84d27df6aa4f4f461436fde4eeae577f24e2484d9bd",
+          "original_A_state_sha256": "8beee3e1661c8ef67ecebd515064e114291e5f5e40e2cb84b2a5ce6d5c9b2f0d",
+          "training_json_sha256": "74f2719505d4fcbda5c4f5b12310ef39d3a30f88d359d5ecb999de905e24a52a"
+        },
+        "1": {
+          "original_A_path": "painn_runs/painn_final/qm7x/seed-1/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "f728bcb97efd1c645f315548ac0e6e51536c63ce7f30fdd8b2839719f6e9632b",
+          "original_A_state_sha256": "c661d53abe9cd08a60eb178462552a4c14e681e419d6d9248bbf8ec60dded26e",
+          "training_json_sha256": "3085fe7dfa5c610731074776ce16463c5fbf68d3207f38faa4c7cd2f06a43dda"
+        },
+        "2": {
+          "original_A_path": "painn_runs/painn_final/qm7x/seed-2/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "ad284f7681aa54364610de28b44ac25c50647ba5441d30f92d0bcb1758fa3f9f",
+          "original_A_state_sha256": "1c599f52f097b6d39c900cea70c27d4deddebab72c83163082c721b56b205c6a",
+          "training_json_sha256": "284fbdd042e06fdb484eb485d596c621c0f52be14e954fad4db3f8b27d21ea03"
+        }
+      },
+      "ani1ccx": {
+        "0": {
+          "original_A_path": "painn_runs/painn_final/ani1ccx/seed-0/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "c8292c4617a910a62395b2500782673b80758a4a55b858e59a187d06b3df7dde",
+          "original_A_state_sha256": "859a86f207774b6b58993984547509e4bc24455d517ac9b7387739feab141526",
+          "training_json_sha256": "2837721976aa85a490e49428172b95a7b9bddbae2e19112f471ace0d74e6039e"
+        },
+        "1": {
+          "original_A_path": "painn_runs/painn_final/ani1ccx/seed-1/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "34be6f7238f39ee19fc3f53bcc674cc60a4165d748980c8dff8f4955f9dd2884",
+          "original_A_state_sha256": "8783834d1d78602eb5f6865701d47bb7f93142d09fa63617d2901d27ce6dc429",
+          "training_json_sha256": "e785b45a305f5dde4f8f5391e0bb381e5913e9fe78cba2ab063325b1fdf47eca"
+        },
+        "2": {
+          "original_A_path": "painn_runs/painn_final/ani1ccx/seed-2/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "9bf19aaf04b7c4e247cbf4fe2d44046a4dfc71f906ad7e9437ed99fd24f0fd72",
+          "original_A_state_sha256": "81c97723d8686cd64d044069383f116714e6e623c89ef0e391822b9ecaf409b4",
+          "training_json_sha256": "b8daf17e4a387bff06ed7e24364abbc07d870c1ee093573f7251e54c362dc599"
+        }
+      },
+      "geom_bace": {
+        "0": {
+          "original_A_path": "painn_runs/painn_final/geom_bace/seed-0/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "7676aeb149ff7930c265111ba8df437c9c6ad7650c69098439d4adb11cc6ad09",
+          "original_A_state_sha256": "1aa753889a1bc570881cbd38c3fda0a17b1b5a1089a5af1e8d237658d1677a81",
+          "training_json_sha256": "de9f13b5667424f67fbfd1ccabb613668f6c239ffc13c323fa000fab2c14c4e9"
+        },
+        "1": {
+          "original_A_path": "painn_runs/painn_final/geom_bace/seed-1/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "d127f5e09b1e200ace9e95253110022fe24cc7302ca27852d7697572cfb60ba3",
+          "original_A_state_sha256": "30f5a096d82d70aeec353fa3f19ac634bbdf8a4fa549b6abe7c4b97ff01e0b5a",
+          "training_json_sha256": "10b1732ab64425864859ba3d3319dce107b1914c6002bd9bed740ae9d3863816"
+        },
+        "2": {
+          "original_A_path": "painn_runs/painn_final/geom_bace/seed-2/checkpoints/original_A/model.pt",
+          "original_A_file_sha256": "1d84643ca04f643cd7c1258d090de63ac2931c571ed67b93ff845a6d1309e2c1",
+          "original_A_state_sha256": "eb2cdc246ce9f11b6df9b3b842233a7caa7d96a59f2be351e8fb7844235b1310",
+          "training_json_sha256": "4b345809f14415588ef77ae1a0f4cbdb5081f08285294eb532c360d5b2054cfb"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "files": [
+    {
+      "path": "results/backbone_ranking_results.json",
+      "bytes": 730408,
+      "sha256": "335f2216b49300151d1dc5c0cfa12e5aa3de3e3e18b605741e8aeb18a21442ef",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/backbone_ranking_results.json"
+    },
+    {
+      "path": "results/centered_comparison.json",
+      "bytes": 40767,
+      "sha256": "0fd0c0bc1874d94790355a2186f42e29eb1e5f0a4d8197d0edaa36a6f85c6f92",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/centered_comparison.json"
+    },
+    {
+      "path": "results/centered_training_results.json",
+      "bytes": 246881,
+      "sha256": "f453274983b3373eeabb7283d75df655eadffdb1686b93effdc622f3dccc2453",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/centered_training_results.json"
+    },
+    {
+      "path": "results/conformer_diagnostic.json",
+      "bytes": 13855,
+      "sha256": "e510cb5017ac8e42da72222b808131e6634fbb4945656ef0c3ba35702e116afb",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/conformer_diagnostic.json"
+    },
+    {
+      "path": "results/dimenetpp_outer_results.json",
+      "bytes": 397913,
+      "sha256": "d7b767d682f02db05aca9858566de85879cb439e3ffb60aecdaa3762f191700c",
+      "source_commit": "dec65f38c55f8ca1797f6d0a29e95c7af7503590",
+      "source_path": "experiments/revision/dimenetpp_outer_results.json"
+    },
+    {
+      "path": "results/final_results.json",
+      "bytes": 414568,
+      "sha256": "f9f1abc99cef243ddccaea30f447b9b96e6e686bc023bbd57f5b867936383470",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/final_results.json"
+    },
+    {
+      "path": "results/geom_bace_eligibility.json",
+      "bytes": 2057,
+      "sha256": "ed17817df2af1aa07015749e1a1540fb086db867622a0d5b07534d31535d3a1b",
+      "source_csv_sha256": "f3fb9ce90bada3e2bd6148b0df13f8f8145a357bf87df0dd5b391ede974fc737",
+      "source_count_archive_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_count_archive_path": "retired/pre-v2/experiments/revision/geom_bace_paired_histories_results.json",
+      "source_count_archive_sha256": "7a1aba97e9eea21a289f49e3bcb00c226f552b95a8c40cfa20ec8c0bccfb7d09",
+      "source_split_sha256": {
+        "transfer_molecules": "773eeab1b05676a82deab31e95da754e7eb4c49039c3f49ed54948e9dc7bb90e",
+        "outer_inputs": "e430e63b9d06e5dfb0206c044d70161d4896a71b93c83627b3a683b5f1e962ce"
+      },
+      "generator": "experiments/runners/audit_geom_bace_eligibility.py",
+      "generator_sha256": "0d2177a010e36a5fbe864f08f5f5686f4a6eaf4f04b332c0759951a6f3218c83"
+    },
+    {
+      "path": "results/mace_outer_results.json",
+      "bytes": 399746,
+      "sha256": "981fa9629ea9300760ed8efa2d5f29c0ef4e164357c726ebb0b3a6dd12a3a5ba",
+      "source_commit": "dec65f38c55f8ca1797f6d0a29e95c7af7503590",
+      "source_path": "experiments/revision/mace_outer_results.json"
+    },
+    {
+      "path": "results/matched_updates.json",
+      "bytes": 276932,
+      "sha256": "5f40ddc8c3c111cf839732c77e5ab43e359ace7c50b78f78921a81ec5b054e27",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/matched_updates.json"
+    },
+    {
+      "path": "results/outer_results.json",
+      "bytes": 737157,
+      "sha256": "885592f9597989320ed0f1b4d8f8997ba1ffd5d4f4d38a5519a5a2d080c1fe06",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/outer_results.json"
+    },
+    {
+      "path": "results/painn_final_results.json",
+      "bytes": 1106465,
+      "sha256": "ea4a621533bed7ad68b37613dabfda800a344cd4100886358d4e4f3fcfe03cc5",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/painn_final_results.json"
+    },
+    {
+      "path": "results/painn_outer_results.json",
+      "bytes": 733902,
+      "sha256": "924182938db83eb3a701d96b53e8058565c35244b3fe6c25f0ae2f77689dace0",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/painn_outer_results.json"
+    },
+    {
+      "path": "results/paper_values.json",
+      "bytes": 42769,
+      "sha256": "e116a04971340834a566c834de82c9d5e2a8822faf998cd5a14ff11e880061aa",
+      "source_archive_sha256": "a6931a955d8683f353a40869f9ac5eb1d0c58b943580c22f95528b99f16c991d",
+      "source_files_sha256": {
+        "sections/method.tex": "392bc93c549b5ab4113090c1c62f7b0e46af688fe5eccec67ee2523c6f82a0f5",
+        "sections/experimental_setup.tex": "794d9b4cdc5f463b17dde95011adca8c0b8207036403b28160823230295ee35f",
+        "supplement.tex": "94831b52c8da57d9ce6e53f7407b0a76b5b25918e642e633b2ef87377d953695"
+      }
+    },
+    {
+      "path": "results/phasemend_results.json",
+      "bytes": 4888632,
+      "sha256": "1dafb74a1d0c85986a17b8939b486a593cf33ea232cefb5d9950be0d11a8d60d",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/phasemend_results.json"
+    },
+    {
+      "path": "results/phasemend_stress_results.json",
+      "bytes": 3491002,
+      "sha256": "6b45fe5e9e091e8e79d92ec767139130d3ac6440741956305b841c6c58e457d8",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/phasemend_stress_results.json"
+    },
+    {
+      "path": "results/spice_controls_results.json",
+      "bytes": 435147,
+      "sha256": "a223d77b896c9161919a23a851bcd2153fd1747ceab18b2015e250055116fef4",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/spice_controls_results.json"
+    },
+    {
+      "path": "results/spice_corrected_results.json",
+      "bytes": 752058,
+      "sha256": "2d36c8b5d368a3d512ec74d9be01550fd056b48f0d51223222a63d486ab237b6",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/spice_corrected_results.json"
+    },
+    {
+      "path": "results/spice_correction_analysis.json",
+      "bytes": 246811,
+      "sha256": "cde2799dbb87846dbe8a27dcab6c667f867aa4f51637f5bb911d50705cb039dd",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/spice_correction_analysis.json"
+    },
+    {
+      "path": "results/table_s7_gpu_benchmark/equivalence_report.json",
+      "bytes": 103554,
+      "sha256": "29e6561220050af954efe6501c4d292f0007588167e3aca0946e756631d0d4d3",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/table_s7_gpu_benchmark/equivalence_report.json"
+    },
+    {
+      "path": "results/table_s7_gpu_benchmark/manifest_sha256.json",
+      "bytes": 12863,
+      "sha256": "68bd5138b7200103bc7013859f2d3349fc82205004f71b455bb87b651d318903",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/table_s7_gpu_benchmark/manifest_sha256.json"
+    },
+    {
+      "path": "results/table_s7_gpu_benchmark/raw_repetitions.csv",
+      "bytes": 145610,
+      "sha256": "7a3edfb63e4d0cfdc2e65ce641d47bffe76bbfe931144e6c06ed1272a9fa4ef2",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/table_s7_gpu_benchmark/raw_repetitions.csv"
+    },
+    {
+      "path": "results/table_s7_gpu_benchmark/summary.json",
+      "bytes": 1626143,
+      "sha256": "8f945f5ff172cbc8ea3103d601e41e59f3d560e48b9e1d93a2dcd8a6d6170db9",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/table_s7_gpu_benchmark/summary.json"
+    },
+    {
+      "path": "results/transfer_comparison.json",
+      "bytes": 46203,
+      "sha256": "56e8923792f129d8a45959ecba5bd745cec443162814b7eb8356193163ef1958",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/transfer_comparison.json"
+    },
+    {
+      "path": "results/weight_comparison.json",
+      "bytes": 342462,
+      "sha256": "3f5df47c247e9205797fac3d679d0480169a2f5c1b79f17e0de0db907a0c8742",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/weight_comparison.json"
+    },
+    {
+      "path": "splits/outer_inputs.json",
+      "bytes": 9842,
+      "sha256": "e430e63b9d06e5dfb0206c044d70161d4896a71b93c83627b3a683b5f1e962ce",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/outer_inputs.json"
+    },
+    {
+      "path": "splits/repair_split_manifest.json",
+      "bytes": 19228,
+      "sha256": "ef355d10f90a1b6be7f47afe39aeb547bdb76cb2875f0cd25045d1f5f29d2b63",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/repair_split_manifest.json"
+    },
+    {
+      "path": "splits/transfer_molecules.json",
+      "bytes": 10518,
+      "sha256": "773eeab1b05676a82deab31e95da754e7eb4c49039c3f49ed54948e9dc7bb90e",
+      "source_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+      "source_path": "experiments/revision/transfer_molecules.json"
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "input_sha256": "f650429e3500700aced9fb8a156539d70bb5343b2aa4def5a9d12f57b8faaf8e",
+  "source_sha256": "d1d6d1c40ea3cb2b8e7f1e7dd2f469086caf8727733966f2aa4b4d12fe86a041",
+  "counts": {
+    "counts": {
+      "retain": 6152,
+      "forget": 1910,
+      "val_aff": 460,
+      "val_ret": 1540
+    },
+    "array_sha256": "12126a4365b8f3037c210f73a2f16df5e065ec873049725fdfb8a0d0c88d5538",
+    "scored_rows": 460,
+    "scored_families": 46,
+    "scored_parents": 46
+  },
+  "retained_families": 616,
+  "retained_sd_mev_atom": 39.721966594936525,
+  "within_sd_mev_atom": 1.3791355384625572,
+  "within_fraction": 0.001205458922679609,
+  "truth": {
+    "gap_mev_atom": 0.0,
+    "order_pct": 100.0,
+    "exact_pct": 100.0,
+    "cost_mev_molecule": 0.0,
+    "mean_gap_mev_atom": 1.6414093934578606,
+    "range_mev_atom": 3.2674761402136143
+  },
+  "frozen": {
+    "flat": {
+      "seeds": [
+        {
+          "gap_mev_atom": 1.6414093934578606,
+          "order_pct": 50.0,
+          "exact_pct": 10.0,
+          "cost_mev_molecule": 135.80537212073978,
+          "mean_gap_mev_atom": 0.0,
+          "range_mev_atom": 0.0
+        },
+        {
+          "gap_mev_atom": 1.6414093934578606,
+          "order_pct": 50.0,
+          "exact_pct": 10.0,
+          "cost_mev_molecule": 135.80537212073978,
+          "mean_gap_mev_atom": 0.0,
+          "range_mev_atom": 0.0
+        },
+        {
+          "gap_mev_atom": 1.6414093934578606,
+          "order_pct": 50.0,
+          "exact_pct": 10.0,
+          "cost_mev_molecule": 135.80537212073978,
+          "mean_gap_mev_atom": 0.0,
+          "range_mev_atom": 0.0
+        }
+      ],
+      "average": {
+        "gap_mev_atom": 1.6414093934578606,
+        "order_pct": 50.0,
+        "exact_pct": 10.0,
+        "cost_mev_molecule": 135.80537212073978,
+        "mean_gap_mev_atom": 0.0,
+        "range_mev_atom": 0.0
+      }
+    },
+    "unchanged": {
+      "seeds": [
+        {
+          "gap_mev_atom": 11.418751053980099,
+          "order_pct": 57.294685990338145,
+          "exact_pct": 21.73913043478261,
+          "cost_mev_molecule": 115.39628223671689,
+          "mean_gap_mev_atom": 12.726022351695145,
+          "range_mev_atom": 24.47470876833667
+        },
+        {
+          "gap_mev_atom": 12.077667930071001,
+          "order_pct": 55.603864734299506,
+          "exact_pct": 23.91304347826087,
+          "cost_mev_molecule": 107.9247061240059,
+          "mean_gap_mev_atom": 13.39806292368018,
+          "range_mev_atom": 25.819164255390998
+        },
+        {
+          "gap_mev_atom": 8.81957954355454,
+          "order_pct": 59.371980676328505,
+          "exact_pct": 21.73913043478261,
+          "cost_mev_molecule": 117.46199679676107,
+          "mean_gap_mev_atom": 10.026659136233123,
+          "range_mev_atom": 20.26643182920373
+        }
+      ],
+      "average": {
+        "gap_mev_atom": 10.77199950920188,
+        "order_pct": 57.423510466988716,
+        "exact_pct": 22.46376811594203,
+        "cost_mev_molecule": 113.59432838582795,
+        "mean_gap_mev_atom": 12.050248137202818,
+        "range_mev_atom": 23.520101617643803
+      }
+    },
+    "clean": {
+      "seeds": [
+        {
+          "gap_mev_atom": 11.021538682900582,
+          "order_pct": 55.65217391304347,
+          "exact_pct": 19.565217391304348,
+          "cost_mev_molecule": 120.60529093129014,
+          "mean_gap_mev_atom": 12.332186224343983,
+          "range_mev_atom": 24.509476497769356
+        },
+        {
+          "gap_mev_atom": 9.782322760362426,
+          "order_pct": 55.410628019323674,
+          "exact_pct": 26.08695652173913,
+          "cost_mev_molecule": 110.83207031491759,
+          "mean_gap_mev_atom": 11.071641030518904,
+          "range_mev_atom": 22.060145502505094
+        },
+        {
+          "gap_mev_atom": 8.370013870395525,
+          "order_pct": 56.03864734299516,
+          "exact_pct": 17.391304347826086,
+          "cost_mev_molecule": 112.30376655974239,
+          "mean_gap_mev_atom": 9.636921208837759,
+          "range_mev_atom": 20.127454529637877
+        }
+      ],
+      "average": {
+        "gap_mev_atom": 9.724625104552844,
+        "order_pct": 55.70048309178744,
+        "exact_pct": 21.014492753623188,
+        "cost_mev_molecule": 114.58037593531668,
+        "mean_gap_mev_atom": 11.013582821233548,
+        "range_mev_atom": 22.2323588433041
+      }
+    },
+    "no_readout": {
+      "seeds": [
+        {
+          "gap_mev_atom": 7.625864837512317,
+          "order_pct": 51.304347826086946,
+          "exact_pct": 10.869565217391305,
+          "cost_mev_molecule": 126.69483143421844,
+          "mean_gap_mev_atom": 8.819534585041845,
+          "range_mev_atom": 17.668209281628545
+        },
+        {
+          "gap_mev_atom": 9.047356141742405,
+          "order_pct": 53.188405797101446,
+          "exact_pct": 15.217391304347826,
+          "cost_mev_molecule": 130.44742128745975,
+          "mean_gap_mev_atom": 10.239569648452427,
+          "range_mev_atom": 19.480237494344298
+        },
+        {
+          "gap_mev_atom": 9.820556225691034,
+          "order_pct": 52.898550724637694,
+          "exact_pct": 6.521739130434782,
+          "cost_mev_molecule": 133.039064622331,
+          "mean_gap_mev_atom": 11.06219061690828,
+          "range_mev_atom": 20.88180475908777
+        }
+      ],
+      "average": {
+        "gap_mev_atom": 8.831259068315248,
+        "order_pct": 52.463768115942024,
+        "exact_pct": 10.869565217391303,
+        "cost_mev_molecule": 130.0604391146697,
+        "mean_gap_mev_atom": 10.040431616800847,
+        "range_mev_atom": 19.343417178353537
+      }
+    },
+    "fixed": {
+      "seeds": [
+        {
+          "gap_mev_atom": 7.783479616953205,
+          "order_pct": 51.44927536231883,
+          "exact_pct": 10.869565217391305,
+          "cost_mev_molecule": 126.69483143421844,
+          "mean_gap_mev_atom": 8.98436773163469,
+          "range_mev_atom": 17.99642885832683
+        },
+        {
+          "gap_mev_atom": 9.16899317498144,
+          "order_pct": 53.091787439613526,
+          "exact_pct": 13.043478260869565,
+          "cost_mev_molecule": 133.57300014183195,
+          "mean_gap_mev_atom": 10.360778544260109,
+          "range_mev_atom": 19.702512284983758
+        },
+        {
+          "gap_mev_atom": 9.979624858076038,
+          "order_pct": 53.1400966183575,
+          "exact_pct": 6.521739130434782,
+          "cost_mev_molecule": 133.039064622331,
+          "mean_gap_mev_atom": 11.218857182108838,
+          "range_mev_atom": 21.20597984479821
+        }
+      ],
+      "average": {
+        "gap_mev_atom": 8.977365883336892,
+        "order_pct": 52.560386473429936,
+        "exact_pct": 10.144927536231883,
+        "cost_mev_molecule": 131.1022987327938,
+        "mean_gap_mev_atom": 10.18800115266788,
+        "range_mev_atom": 19.63497366270293
+      }
+    },
+    "geometry": {
+      "seeds": [
+        {
+          "gap_mev_atom": 3.540689532129092,
+          "order_pct": 53.81642512077294,
+          "exact_pct": 13.043478260869565,
+          "cost_mev_molecule": 107.4627774809335,
+          "mean_gap_mev_atom": 4.6567628707679845,
+          "range_mev_atom": 9.697481432443874
+        },
+        {
+          "gap_mev_atom": 3.540689532129092,
+          "order_pct": 53.81642512077294,
+          "exact_pct": 13.043478260869565,
+          "cost_mev_molecule": 107.4627774809335,
+          "mean_gap_mev_atom": 4.6567628707679845,
+          "range_mev_atom": 9.697481432443874
+        },
+        {
+          "gap_mev_atom": 3.540689532129092,
+          "order_pct": 53.81642512077294,
+          "exact_pct": 13.043478260869565,
+          "cost_mev_molecule": 107.4627774809335,
+          "mean_gap_mev_atom": 4.6567628707679845,
+          "range_mev_atom": 9.697481432443874
+        }
+      ],
+      "average": {
+        "gap_mev_atom": 3.540689532129092,
+        "order_pct": 53.81642512077294,
+        "exact_pct": 13.043478260869565,
+        "cost_mev_molecule": 107.4627774809335,
+        "mean_gap_mev_atom": 4.6567628707679845,
+        "range_mev_atom": 9.697481432443874
+      }
+    },
+    "minimum": {
+      "seeds": [
+        {
+          "gap_mev_atom": 6.8654783408742235,
+          "order_pct": 52.27053140096617,
+          "exact_pct": 13.043478260869565,
+          "cost_mev_molecule": 117.82564048142218,
+          "mean_gap_mev_atom": 8.094443071886662,
+          "range_mev_atom": 16.270648954893563
+        },
+        {
+          "gap_mev_atom": 8.149152953041925,
+          "order_pct": 54.78260869565217,
+          "exact_pct": 10.869565217391305,
+          "cost_mev_molecule": 127.86083344706083,
+          "mean_gap_mev_atom": 9.347217610297923,
+          "range_mev_atom": 17.72366892784994
+        },
+        {
+          "gap_mev_atom": 8.46402761283892,
+          "order_pct": 53.285024154589365,
+          "exact_pct": 4.3478260869565215,
+          "cost_mev_molecule": 130.679659451625,
+          "mean_gap_mev_atom": 9.654966359247082,
+          "range_mev_atom": 18.844604012509446
+        }
+      ],
+      "average": {
+        "gap_mev_atom": 7.826219635585021,
+        "order_pct": 53.446054750402574,
+        "exact_pct": 9.420289855072463,
+        "cost_mev_molecule": 125.4553777933693,
+        "mean_gap_mev_atom": 9.032209013810558,
+        "range_mev_atom": 17.61297396508432
+      }
+    }
+  },
+  "seed_zero_candidate": {
+    "gap_mev_atom": 1.2886971810186312,
+    "order_pct": 63.140096618357475,
+    "exact_pct": 17.391304347826086,
+    "cost_mev_molecule": 99.15468021933086,
+    "mean_gap_mev_atom": 0.4354772631727865,
+    "range_mev_atom": 0.8984834449657856
+  },
+  "candidate_metrics": {
+    "gap_mae_mev_atom": 1.2886971810186312,
+    "b_gap_mae_mev_atom": 1.2886971810186312,
+    "history_gap_mev_atom": 1.2972714689913514e-15,
+    "regret_mev": 99.15468021933086,
+    "b_regret_mev": 99.15468021933086,
+    "exact_top1_pct": 17.391304347826086,
+    "top1_5mev_atom_pct": 100.0,
+    "tied_top1_pct": 0.0,
+    "unaffected_min_mae_mev_atom": 13.00259550348476,
+    "forget_history_mev_atom": 0.6425164640709461,
+    "affected_families": 46,
+    "affected_structures": 460
+  },
+  "candidate_minus_control": {
+    "flat": {
+      "delta": {
+        "gap_mev_atom": -0.35271221243922996,
+        "order_pct": 13.140096618357486,
+        "exact_pct": 7.391304347826087,
+        "cost_mev_molecule": -36.65069190140891,
+        "mean_gap_mev_atom": 0.4354772631727865,
+        "range_mev_atom": 0.8984834449657856
+      },
+      "interval95": {
+        "gap_mev_atom": [
+          -0.3943159481717375,
+          -0.31421273174552966
+        ],
+        "order_pct": [
+          9.758454106280196,
+          16.521739130434774
+        ],
+        "exact_pct": [
+          -3.4782608695652173,
+          18.26086956521739
+        ],
+        "cost_mev_molecule": [
+          -57.83644894625349,
+          -15.457792004298948
+        ],
+        "mean_gap_mev_atom": [
+          0.38591047706506015,
+          0.48864031333703223
+        ],
+        "range_mev_atom": [
+          0.7991783782043246,
+          1.0043691731542033
+        ]
+      }
+    },
+    "minimum": {
+      "delta": {
+        "gap_mev_atom": -5.576781159855592,
+        "order_pct": 10.869565217391303,
+        "exact_pct": 4.3478260869565215,
+        "cost_mev_molecule": -18.6709602620913,
+        "mean_gap_mev_atom": -7.658965808713874,
+        "range_mev_atom": -15.372165509927779
+      },
+      "interval95": {
+        "gap_mev_atom": [
+          -6.456109798279168,
+          -4.762039188222241
+        ],
+        "order_pct": [
+          6.231884057971011,
+          15.700483091787437
+        ],
+        "exact_pct": [
+          -8.695652173913043,
+          17.391304347826086
+        ],
+        "cost_mev_molecule": [
+          -51.283728468056076,
+          12.945129923711029
+        ],
+        "mean_gap_mev_atom": [
+          -8.554998879589501,
+          -6.829830371590906
+        ],
+        "range_mev_atom": [
+          -16.90897062388829,
+          -13.907890056769599
+        ]
+      }
+    },
+    "unchanged": {
+      "delta": {
+        "gap_mev_atom": -10.130053872961465,
+        "order_pct": 5.845410628019326,
+        "exact_pct": -4.3478260869565215,
+        "cost_mev_molecule": -16.241602017386025,
+        "mean_gap_mev_atom": -12.290545088522359,
+        "range_mev_atom": -23.576225323370885
+      },
+      "interval95": {
+        "gap_mev_atom": [
+          -11.689634971862633,
+          -8.663175705327479
+        ],
+        "order_pct": [
+          1.739130434782611,
+          9.903381642512077
+        ],
+        "exact_pct": [
+          -19.565217391304348,
+          10.869565217391305
+        ],
+        "cost_mev_molecule": [
+          -50.401331799754246,
+          17.07874811684672
+        ],
+        "mean_gap_mev_atom": [
+          -13.873331405331156,
+          -10.788405108291174
+        ],
+        "range_mev_atom": [
+          -26.171799619690805,
+          -21.065185613043454
+        ]
+      }
+    },
+    "geometry": {
+      "delta": {
+        "gap_mev_atom": -2.2519923511104625,
+        "order_pct": 9.32367149758454,
+        "exact_pct": 4.3478260869565215,
+        "cost_mev_molecule": -8.308097261602652,
+        "mean_gap_mev_atom": -4.221285607595197,
+        "range_mev_atom": -8.798997987478087
+      },
+      "interval95": {
+        "gap_mev_atom": [
+          -2.7286755743546234,
+          -1.7806729139917075
+        ],
+        "order_pct": [
+          5.36231884057971,
+          13.09178743961352
+        ],
+        "exact_pct": [
+          -10.869565217391305,
+          19.565217391304348
+        ],
+        "cost_mev_molecule": [
+          -32.87114887910751,
+          15.21198346827473
+        ],
+        "mean_gap_mev_atom": [
+          -4.688113445871525,
+          -3.757650768885442
+        ],
+        "range_mev_atom": [
+          -9.62830030637193,
+          -7.975837448617494
+        ]
+      }
+    }
+  }
+}
