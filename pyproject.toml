@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phasemend"
+version = "0.1.0"
+description = "Ranking-aware machine unlearning for molecular geometry selection"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "torch>=2.8"]
+
+[project.optional-dependencies]
+backbones = ["torch-geometric", "e3nn", "mace-torch"]
+experiments = ["pymatgen", "h5py", "rdkit"]
+test = ["pytest", "build"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

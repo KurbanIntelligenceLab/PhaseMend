@@ -1,0 +1,286 @@
+{
+  "code_sha256": {
+    "molecular_backend.py": "f32a3bd6a39fc6c2675522980a4df898e91e4dc90d21d843ada130e2eed4f9a1",
+    "prepare_repair_splits.py": "c5faacaa47718b6c9549e158a0ed574e8a5ab127120e4be24b1a2644fc333d50",
+    "prepare_transfer_molecules.py": "5f5f62514d7fe4da538a053a381d2292e18c8448b1ebd21ba37cb1e1d795640b"
+  },
+  "energy_units": "eV/atom",
+  "order": "SHA-256 of transfer-v1/ followed by rank-free ID",
+  "panels": {
+    "ani1ccx": {
+      "alternate": "wB97X/6-31G*",
+      "element_support": {
+        "1": 3037,
+        "6": 3006,
+        "7": 2022,
+        "8": 820
+      },
+      "excluded_inner_rows": 0,
+      "excluded_nontraining_rows": 2700,
+      "offset_ev": {
+        "alt": {
+          "1": -16.16428085259086,
+          "6": -1036.4672499886306,
+          "7": -1489.0615728721189,
+          "8": -2046.1845616720123
+        },
+        "target": {
+          "1": -16.21759184883869,
+          "6": -1035.2998477057756,
+          "7": -1488.0599337708807,
+          "8": -2045.4033353529435
+        }
+      },
+      "ordered_ids_sha256": "fcf597942fb33889eae96804aac22e06d93a925f475cfaa3aa7d9dcdc13875f3",
+      "overlap": {
+        "fit_outer": 0,
+        "fit_validation": 0,
+        "legacy_groups_fit_validation": 0,
+        "parent": "formula",
+        "validation_outer": 0
+      },
+      "partitions": {
+        "forget": {
+          "families": 399,
+          "ordered_ids_sha256": "db0c9c148b7d6b84a902dde217b44571c4fdd329f2b5b930cf23f6b0d0c1391c",
+          "rows": 3210,
+          "scored_families": 399,
+          "scored_rows": 3210,
+          "scored_units": 115,
+          "singleton_rows": 0,
+          "units": 115,
+          "units_sha256": "c38b09183fa5a32e0be458e1e9ce0c1a6b6354f12605c3d7d20cc9b0914d6242"
+        },
+        "retain": {
+          "families": 378,
+          "ordered_ids_sha256": "9f6bce58b24f23447c11c67b426fa1ff7a77c9697c47cf8e0cfd890d63601236",
+          "rows": 3037,
+          "scored_families": 378,
+          "scored_rows": 3037,
+          "scored_units": 122,
+          "singleton_rows": 0,
+          "units": 122,
+          "units_sha256": "c3a08f053c2f1339ab90413d0e90ad3330c6ad34955765126617d0791310312a"
+        },
+        "val_aff": {
+          "families": 78,
+          "ordered_ids_sha256": "dcb1a15b127fc31a68918a4326d777a5e2cec18950d70f6163e5f98e95c66c04",
+          "rows": 644,
+          "scored_families": 78,
+          "scored_rows": 644,
+          "scored_units": 28,
+          "singleton_rows": 0,
+          "units": 28,
+          "units_sha256": "9cc2adb9033e168e827f104ac1464da1744f7db9f8cd2cf9c98bfe2573d57343"
+        },
+        "val_ret": {
+          "families": 100,
+          "ordered_ids_sha256": "bf6aeff85372810a74e1c14234a76e50fe91166b3bd944004e2a85207c645ba5",
+          "rows": 788,
+          "scored_families": 100,
+          "scored_rows": 788,
+          "scored_units": 31,
+          "singleton_rows": 0,
+          "units": 31,
+          "units_sha256": "612eb65933a398ad8fe105573ef67fb44052e9e51006cb0d89dc3b15b3eaf181"
+        }
+      },
+      "preselection": "Within connectivity groups the original pack filtered and sampled by alternate energy.",
+      "rank": 4,
+      "reference_rows": 3037,
+      "sha256": "0ca58c8290e7aa3a5adb5ecce0479ee77ed4ebc26707d108ab57663c73af0c66",
+      "source_sha256": "51aaaeac5384aecffce56f0e44544b5b059bbb8a89d95247595f26ba7b52e135",
+      "split_manifest_sha256": "d7043637d76980a8bb57c924a74eb8868c60248bf9fa430d81e36ec530f1a2f4",
+      "split_sha256": "01c4481559475a82ba38ba73201ba0ccd9563b9534bd7176070b6bc2758e862f",
+      "target": "CCSD(T)*/CBS"
+    },
+    "geom_bace": {
+      "alternate": "GFN2-xTB",
+      "element_support": {
+        "1": 6152,
+        "16": 1290,
+        "17": 970,
+        "6": 6152,
+        "7": 6152,
+        "8": 5862,
+        "9": 2160
+      },
+      "excluded_inner_rows": 0,
+      "excluded_nontraining_rows": 4470,
+      "offset_ev": {
+        "alt": {
+          "1": -13.695492919365204,
+          "16": -85.66801893600157,
+          "17": -123.96135730024336,
+          "6": -58.07313015401826,
+          "7": -80.98833065839665,
+          "8": -112.12083492680071,
+          "9": -128.35398486004192
+        },
+        "target": {
+          "1": -16.27645365809219,
+          "16": -10832.665622323284,
+          "17": -12522.342746978722,
+          "6": -1036.5982973781422,
+          "7": -1490.4266215292162,
+          "8": -2047.503844139437,
+          "9": -2716.7243477157517
+        }
+      },
+      "ordered_ids_sha256": "4238f0ea31ec0c215de210c59f7fbfd952bf12f0634e8a7c18f0312c7fdec9ea",
+      "overlap": {
+        "fit_outer": 18,
+        "fit_validation": 0,
+        "legacy_groups_fit_validation": 0,
+        "parent": "InChIKey first block",
+        "validation_outer": 4
+      },
+      "partitions": {
+        "forget": {
+          "families": 191,
+          "ordered_ids_sha256": "6c76341da266d3701d0703c1bced8f9ddad3df75019d230b2ab738cb38143134",
+          "rows": 1910,
+          "scored_families": 191,
+          "scored_rows": 1910,
+          "scored_units": 191,
+          "singleton_rows": 0,
+          "units": 191,
+          "units_sha256": "db50c40b8f7ec27b584e116f1b9a8b1e169351ffe2f12f1f1371f3a9b115f563"
+        },
+        "retain": {
+          "families": 616,
+          "ordered_ids_sha256": "454c2eef9803759aa73247a893f7c762da87141cc422994101baaaf0360784c4",
+          "rows": 6152,
+          "scored_families": 616,
+          "scored_rows": 6152,
+          "scored_units": 616,
+          "singleton_rows": 0,
+          "units": 616,
+          "units_sha256": "df2de83307cb6fa06132fbd8d3a7d0bc7a9cc8d88d2bbe37dd35dacd0b69d137"
+        },
+        "val_aff": {
+          "families": 46,
+          "ordered_ids_sha256": "8e9b2534caa0bcb0d7824182f7fdcf3ca357ab686bf1f8b68772212b28efd9c2",
+          "rows": 460,
+          "scored_families": 46,
+          "scored_rows": 460,
+          "scored_units": 46,
+          "singleton_rows": 0,
+          "units": 46,
+          "units_sha256": "358b42af6d46fc60aa570d052049eba635a801e9fc8621065b154d6f7f5ede0a"
+        },
+        "val_ret": {
+          "families": 154,
+          "ordered_ids_sha256": "46c661ecd1cc2db6c87296a9f0be3504526fc88c33faa32ae66bec5b1478ec78",
+          "rows": 1540,
+          "scored_families": 154,
+          "scored_rows": 1540,
+          "scored_units": 154,
+          "singleton_rows": 0,
+          "units": 154,
+          "units_sha256": "b95d1252fc85f9dc3894d518e82b66a14d4c5575fab5e4694bd1f8e59145dd05"
+        }
+      },
+      "preselection": "Original pack sampled by alternate energy. Some connectivity blocks recur in excluded outer rows.",
+      "rank": 7,
+      "reference_rows": 6152,
+      "sha256": "f650429e3500700aced9fb8a156539d70bb5343b2aa4def5a9d12f57b8faaf8e",
+      "source_sha256": "09d2a68884606b0e3b485b7a0ee36757dd5cafcec4309af9c381ea773459fc62",
+      "split_manifest_sha256": "e4c0e23385707d4a936752502768f4c8a0533fc191ac7feb113d47e69fb96d13",
+      "split_sha256": "af9186dfea720196815f6146b15f6e0ab5962323329c64c0903c8088bcd5bd41",
+      "target": "r2SCAN-3c/mTZVPP"
+    },
+    "qemfi": {
+      "alternate": "CAM-B3LYP/6-31G",
+      "element_support": {
+        "1": 4120,
+        "6": 4120,
+        "7": 3660,
+        "8": 3660
+      },
+      "excluded_inner_rows": 440,
+      "excluded_nontraining_rows": 2530,
+      "n_buffer_excluded": 276,
+      "n_remainder_dropped": 164,
+      "offset_ev": {
+        "alt": {
+          "1": -16.360186456173963,
+          "6": -1035.7032703185985,
+          "7": -1489.0168749430559,
+          "8": -2044.956926901818
+        },
+        "target": {
+          "1": -16.422073718026393,
+          "6": -1036.2854596136635,
+          "7": -1490.2478401419137,
+          "8": -2046.8463009767606
+        }
+      },
+      "ordered_ids_sha256": "3ad9b6fb8520f862c188d88ddb273528584ae14164e9f1bd3a40732811105577",
+      "overlap": {
+        "fit_outer": 9,
+        "fit_validation": 9,
+        "legacy_groups_fit_validation": 622,
+        "minimum_frame_separation": 301,
+        "parent": "molecule",
+        "validation_outer": 9
+      },
+      "partitions": {
+        "forget": {
+          "families": 270,
+          "ordered_ids_sha256": "c4b0908360938882e58b35ae134b84e45fe742adb699f3da68c2c02e72354af3",
+          "rows": 2700,
+          "scored_families": 270,
+          "scored_rows": 2700,
+          "scored_units": 270,
+          "singleton_rows": 0,
+          "units": 270,
+          "units_sha256": "92b992ed31146e807cc55de28eb04250a099bc4273c96688ae016c2bd76887f2"
+        },
+        "retain": {
+          "families": 412,
+          "ordered_ids_sha256": "8ca0339e6a7f64d960ec568692158371e36d81e08f9ba25f2ed8b27751496f7b",
+          "rows": 4120,
+          "scored_families": 412,
+          "scored_rows": 4120,
+          "scored_units": 412,
+          "singleton_rows": 0,
+          "units": 412,
+          "units_sha256": "2370aa74c7e3081fe769d3661a737b0ae4e2ba96b0b0a6aa8965a258b6a3937e"
+        },
+        "val_aff": {
+          "families": 152,
+          "ordered_ids_sha256": "7d6ae08af9e2f3ead79a50203fba4bf228d0598777425aaf5801414801237324",
+          "rows": 1520,
+          "scored_families": 152,
+          "scored_rows": 1520,
+          "scored_units": 152,
+          "singleton_rows": 0,
+          "units": 152,
+          "units_sha256": "f5e64fd5374e16586324ed696d1a8b9bc52066d45d4bfefe25ce7c2c386f7b42"
+        },
+        "val_ret": {
+          "families": 22,
+          "ordered_ids_sha256": "09f5cfe871fa8f798f306bed7fbc2c27e1878290de330aa8605db417ac321c3d",
+          "rows": 220,
+          "scored_families": 22,
+          "scored_rows": 220,
+          "scored_units": 22,
+          "singleton_rows": 0,
+          "units": 22,
+          "units_sha256": "918207f13a846ff976f9ceda04800dcd5fa73e15cb3d1c3111690d8e84b148f2"
+        }
+      },
+      "preselection": "Same molecules in each period. Frozen inner groups of ten replace the legacy random groups.",
+      "rank": 4,
+      "reference_rows": 4120,
+      "sha256": "6894fcda03230661179d3c0a1bbcf476dcbd9dcf8d8cc07e741044ee1cbaf838",
+      "source_sha256": "3d1d6502aeff08ed97322458354a2a813e488839cb21b5475ba4cb10879e8cfd",
+      "split_manifest_sha256": "c3ddf3a2ce163335e3b025c46be94b2872d59bf2c4210e6487966c7a0b44f80d",
+      "split_sha256": "9e008e66cd4d5c0425010a989f1312bdb24bfecfb6b3025f4f8116367df49f76",
+      "target": "CAM-B3LYP/def2-TZVP"
+    }
+  },
+  "source_manifest_sha256": "280fdeb30b488059079055b78853022468e94f837e6a3fabbb3a99a76bbb5f8f",
+  "version": "transfer-v1"
+}

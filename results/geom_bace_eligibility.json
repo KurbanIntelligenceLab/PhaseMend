@@ -1,0 +1,73 @@
+{
+  "bace_csv": {
+    "url": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/bace.csv",
+    "sha256": "f3fb9ce90bada3e2bd6148b0df13f8f8145a357bf87df0dd5b391ede974fc737",
+    "bytes": 3897767,
+    "entries": 1513,
+    "unique_cids": 1513,
+    "rdkit_version": "2026.09.3"
+  },
+  "source_pack": {
+    "archive_source": "retired/pre-v2/experiments/revision/geom_bace_paired_histories_results.json",
+    "archive_commit": "2533a47b3673e0c857eb1bdcf0169a76ac115848",
+    "archive_sha256": "7a1aba97e9eea21a289f49e3bcb00c226f552b95a8c40cfa20ec8c0bccfb7d09",
+    "counts": {
+      "n_total": 14532,
+      "n_train": 10062,
+      "n_retain": 7692,
+      "n_forget": 2370,
+      "n_test": 4470,
+      "n_test_ret": 3270,
+      "n_test_aff": 1200
+    },
+    "paired_pack_sha256": "09d2a68884606b0e3b485b7a0ee36757dd5cafcec4309af9c381ea773459fc62"
+  },
+  "max_geometries_per_molecule": 10,
+  "unaffected_geometries_before_outer_filter": 10962,
+  "minimum_unaffected_molecules": 1097,
+  "rules": [
+    {
+      "rule": 1,
+      "affected_entries": 716,
+      "unaffected_upper_bound": 797,
+      "satisfies_unaffected_bound": false
+    },
+    {
+      "rule": 2,
+      "affected_entries": 374,
+      "unaffected_upper_bound": 1139,
+      "satisfies_unaffected_bound": true
+    },
+    {
+      "rule": 3,
+      "affected_entries": 434,
+      "unaffected_upper_bound": 1079,
+      "satisfies_unaffected_bound": false
+    },
+    {
+      "rule": 4,
+      "affected_entries": 798,
+      "unaffected_upper_bound": 715,
+      "satisfies_unaffected_bound": false
+    }
+  ],
+  "compatible_rules": [
+    2
+  ],
+  "selected_rule": 2,
+  "training_molecules": 1007,
+  "training_affected_molecules": 237,
+  "removed_outer_rows": {
+    "affected": 30,
+    "unaffected": 200,
+    "total": 230
+  },
+  "held_out_families": {
+    "affected": 117,
+    "unaffected": 308
+  },
+  "split_sha256": {
+    "transfer_molecules": "773eeab1b05676a82deab31e95da754e7eb4c49039c3f49ed54948e9dc7bb90e",
+    "outer_inputs": "e430e63b9d06e5dfb0206c044d70161d4896a71b93c83627b3a683b5f1e962ce"
+  }
+}

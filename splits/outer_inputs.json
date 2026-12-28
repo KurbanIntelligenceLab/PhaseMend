@@ -1,0 +1,270 @@
+{
+  "split": "historical_outer_split_2",
+  "target_units": "absolute eV/atom for within-family gaps only",
+  "executable": "PYTHONPATH=src:tools/revision python tools/revision/prepare_outer.py --source <source-repository>/runs --out runs/outer_inputs",
+  "scope": "Held apart from the frozen development bank. Earlier studies used historical outer data.",
+  "script_sha256": {
+    "prepare_outer.py": "5d32bf713d53168339d35fa2e49858349241b27c801262a612a496d5d6d21504",
+    "prepare_outer_repair.py": "d4de8f3a2e88ab28b1ea02e61a9b0c9764f735194feac83e742a7a7a5a49e313",
+    "prepare_repair_splits.py": "c5faacaa47718b6c9549e158a0ed574e8a5ab127120e4be24b1a2644fc333d50",
+    "prepare_transfer_molecules.py": "5f5f62514d7fe4da538a053a381d2292e18c8448b1ebd21ba37cb1e1d795640b",
+    "final_splits.py": "9d9d7b23c636962b716d59402bf22c8b9568e8c69ca0ff57d7cba2bdb1b14a83"
+  },
+  "panels": {
+    "ani1ccx": {
+      "source_sha256": {
+        "ani1ccx_paired_s123.npz": "51aaaeac5384aecffce56f0e44544b5b059bbb8a89d95247595f26ba7b52e135",
+        "inner_val_manifest_v1.json": "280fdeb30b488059079055b78853022468e94f837e6a3fabbb3a99a76bbb5f8f"
+      },
+      "target": "CCSD(T)*/CBS",
+      "raw_outer_rows": 2700,
+      "definition": "Historical affected mask. Source pack selected candidates using alternate energy.",
+      "excluded_development_parents": [],
+      "removed_rows": 0,
+      "counts": {
+        "val_aff": {
+          "rows": 1369,
+          "families": 173,
+          "parents": 63
+        },
+        "val_ret": {
+          "rows": 1331,
+          "families": 172,
+          "parents": 60
+        }
+      },
+      "development_sha256": "0ca58c8290e7aa3a5adb5ecce0479ee77ed4ebc26707d108ab57663c73af0c66",
+      "sha256": "2de02640a1e75345d72803e915842745b998eb6f8fba5dc53605294d41b11232"
+    },
+    "geom_bace": {
+      "source_sha256": {
+        "geom_bace_paired_s123.npz": "09d2a68884606b0e3b485b7a0ee36757dd5cafcec4309af9c381ea773459fc62",
+        "inner_val_manifest_v1.json": "280fdeb30b488059079055b78853022468e94f837e6a3fabbb3a99a76bbb5f8f"
+      },
+      "target": "r2SCAN-3c/mTZVPP",
+      "raw_outer_rows": 4470,
+      "definition": "Historical affected mask. Source pack selected candidates using alternate energy.",
+      "excluded_development_parents": [
+        "ARWLTZWIOYRTKV",
+        "DAWFJSNCVYTRMO",
+        "DQYKHJYAOKSEPD",
+        "DZIXUQJNRCUJQW",
+        "IBPGEEKFYIPLRV",
+        "IUSARDYWEPUTPN",
+        "JEEOUWBWJFSMIP",
+        "JFVCKHOQNLFVNL",
+        "LQOCXPOKEPYGTJ",
+        "MELQHVBGGSKVJQ",
+        "MRYFMHAPTQCQLE",
+        "PBXQNTXVQOUXNO",
+        "PZSMDBYYYKPYFV",
+        "QNSBKNRQYCQXMO",
+        "RNJTYVPMRSKRKE",
+        "SFUUSYIYAKSHRW",
+        "SQRMALBFLFFPQZ",
+        "UJZFSYZNJMWXJO",
+        "XBWQSEBJKSPBBV",
+        "XYJDOUBLYLOJJL",
+        "YBXYDJCRBQOXMI",
+        "YQFNSFOVYAQJAF"
+      ],
+      "removed_rows": 230,
+      "counts": {
+        "val_aff": {
+          "rows": 1170,
+          "families": 117,
+          "parents": 117
+        },
+        "val_ret": {
+          "rows": 3070,
+          "families": 308,
+          "parents": 305
+        }
+      },
+      "development_sha256": "f650429e3500700aced9fb8a156539d70bb5343b2aa4def5a9d12f57b8faaf8e",
+      "sha256": "d160640cb66df59ed1c5bdf4487bd16cf85a8700783b1e32a08711f03869cccf"
+    },
+    "qemfi": {
+      "source_sha256": {
+        "qemfi_paired_s123.npz": "3d1d6502aeff08ed97322458354a2a813e488839cb21b5475ba4cb10879e8cfd",
+        "inner_val_manifest_v1.json": "280fdeb30b488059079055b78853022468e94f837e6a3fabbb3a99a76bbb5f8f",
+        "qemfi_inner_split_v1.npz": "9e008e66cd4d5c0425010a989f1312bdb24bfecfb6b3025f4f8116367df49f76"
+      },
+      "target": "CAM-B3LYP/def2-TZVP",
+      "raw_outer_rows": 2530,
+      "per_molecule": {
+        "acrolein": {
+          "separation_frames": 309,
+          "threshold": 0.06538617357219491,
+          "dropped_remainder": 0,
+          "changed_flags": 0
+        },
+        "alanine": {
+          "separation_frames": 301,
+          "threshold": 0.15751922272250743,
+          "dropped_remainder": 10,
+          "changed_flags": 203
+        },
+        "dmabn": {
+          "separation_frames": 321,
+          "threshold": 0.056241767238318564,
+          "dropped_remainder": 0,
+          "changed_flags": 0
+        },
+        "nitrophenol": {
+          "separation_frames": 360,
+          "threshold": 0.05923284845519437,
+          "dropped_remainder": 0,
+          "changed_flags": 0
+        },
+        "o-hbdi": {
+          "separation_frames": 315,
+          "threshold": 0.08737828582611847,
+          "dropped_remainder": 0,
+          "changed_flags": 0
+        },
+        "sma": {
+          "separation_frames": 404,
+          "threshold": 0.07165743670664174,
+          "dropped_remainder": 0,
+          "changed_flags": 0
+        },
+        "thymine": {
+          "separation_frames": 319,
+          "threshold": 0.05382808732958149,
+          "dropped_remainder": 10,
+          "changed_flags": 105
+        },
+        "urea": {
+          "separation_frames": 314,
+          "threshold": 0.047238653975327914,
+          "dropped_remainder": 10,
+          "changed_flags": 117
+        },
+        "urocanic": {
+          "separation_frames": 322,
+          "threshold": 0.5291156940114972,
+          "dropped_remainder": 10,
+          "changed_flags": 3
+        }
+      },
+      "minimum_frame_separation": 301,
+      "definition": "Frozen development distortion threshold applied to familiar molecules at later times. Regroup historical split 2 by molecule and distortion, permute and keep complete tens.",
+      "removed_rows": 40,
+      "counts": {
+        "val_aff": {
+          "rows": 2030,
+          "families": 203,
+          "parents": 9
+        },
+        "val_ret": {
+          "rows": 460,
+          "families": 46,
+          "parents": 4
+        }
+      },
+      "development_sha256": "6894fcda03230661179d3c0a1bbcf476dcbd9dcf8d8cc07e741044ee1cbaf838",
+      "sha256": "65c7e0e8dae3c84b419f0ceca98ff5c458436ad259175e5dc8b0e9826c03ca00"
+    },
+    "multixc_support": {
+      "source_sha256": {
+        "multixc_qm9_paired_s123.npz": "25c8e932ba220d6dc92bd490c66635a6340f060c1761808a31114713044a59a9",
+        "uncharacterized.txt": "3aa5115d540b356de94791d4a74c3bf1ed91c469ecf52a4f5d7cc0506fe02e24",
+        "molecules_qm9.csv": "ae20e023d9f9320c7c2a81abbe57798446d99a4dedbbc9b0ad25fc6883d55f39",
+        "xyzfiles.zip": "b381209b12307d2db21919505aee1cb24f6699868df9cde27f1a7804aa97f8ac"
+      },
+      "target": "B3LYP-D_TZP",
+      "raw_split2_rows": 1472,
+      "raw_split2_formulas": 118,
+      "selection": "Legacy test formulas and caps, hash-sampled IDs after connectivity exclusions.",
+      "connectivity_exclusions_in_panel_formulas": 891,
+      "shortfalls_after_filter": {
+        "qm9:C2H2N6O": 1,
+        "qm9:C3H3FN4": 4,
+        "qm9:C2H3N3O": 1,
+        "qm9:C3H7N3O": 2,
+        "qm9:C3H7N3O2": 4
+      },
+      "repeated_smiles_rows_preserved": 2,
+      "unsampled_eligible_candidates": 47129,
+      "singleton_rows_removed": 0,
+      "counts": {
+        "val_aff": {
+          "rows": 380,
+          "families": 30,
+          "parents": 30
+        },
+        "val_ret": {
+          "rows": 1080,
+          "families": 88,
+          "parents": 88
+        }
+      },
+      "development_sha256": "d923f720ecfc0defaba7b487d9f2f93d6d2ff10862921501f97cb19f02de9327",
+      "sha256": "35c8b6941924b7c9d8763fae40e517be66b3f31efbe41989d0e8493b4651145b"
+    },
+    "multixc_absent": {
+      "source_sha256": {
+        "multixc_qm9_paired_s123.npz": "25c8e932ba220d6dc92bd490c66635a6340f060c1761808a31114713044a59a9",
+        "uncharacterized.txt": "3aa5115d540b356de94791d4a74c3bf1ed91c469ecf52a4f5d7cc0506fe02e24",
+        "molecules_qm9.csv": "ae20e023d9f9320c7c2a81abbe57798446d99a4dedbbc9b0ad25fc6883d55f39",
+        "xyzfiles.zip": "b381209b12307d2db21919505aee1cb24f6699868df9cde27f1a7804aa97f8ac"
+      },
+      "target": "B3LYP-D_TZP",
+      "raw_split2_rows": 1472,
+      "raw_split2_formulas": 118,
+      "selection": "Legacy test formulas and caps, hash-sampled IDs after connectivity exclusions.",
+      "connectivity_exclusions_in_panel_formulas": 891,
+      "shortfalls_after_filter": {
+        "qm9:C2H2N6O": 1,
+        "qm9:C3H3FN4": 4,
+        "qm9:C2H3N3O": 1,
+        "qm9:C3H7N3O": 2,
+        "qm9:C3H7N3O2": 4
+      },
+      "repeated_smiles_rows_preserved": 2,
+      "unsampled_eligible_candidates": 47129,
+      "singleton_rows_removed": 0,
+      "counts": {
+        "val_aff": {
+          "rows": 380,
+          "families": 30,
+          "parents": 30
+        },
+        "val_ret": {
+          "rows": 1080,
+          "families": 88,
+          "parents": 88
+        }
+      },
+      "development_sha256": "71cc1f4cd91f4ab82a4c7f40d3b6454e11cc13e1cb6a2445866c7c4535c80539",
+      "sha256": "35c8b6941924b7c9d8763fae40e517be66b3f31efbe41989d0e8493b4651145b"
+    },
+    "qm7x": {
+      "source_sha256": {
+        "qm7x_multifidelity_s123.npz": "c55fe8f000b3346319e3146977f5ad85da17a7b5ac712bab43b00bd7ed2e6c3d",
+        "DupMols.dat": "0666a617f851b3870cfff26f327d5b496c00427c71a5a39149ff88eb8d43839b"
+      },
+      "target": "PBE0+MBD",
+      "raw_split2_rows": 4086,
+      "excluded_split1_rows": 4148,
+      "selection": "Legacy optimized conformers, deduplicated before requiring two per molecule and isomer.",
+      "duplicate_rows_removed": 195,
+      "singleton_rows_removed": 563,
+      "counts": {
+        "val_aff": {
+          "rows": 278,
+          "families": 67,
+          "parents": 33
+        },
+        "val_ret": {
+          "rows": 3050,
+          "families": 652,
+          "parents": 347
+        }
+      },
+      "development_sha256": "b0118a88b435387cc0218e2111f38ca9b584bc83a3dfe3d91673fed175ac6be0",
+      "sha256": "93251ab33cfca23d7180aa3b4ed4d5dd74ac87d83569d1fe28573a1d2d98fff8"
+    }
+  }
+}
